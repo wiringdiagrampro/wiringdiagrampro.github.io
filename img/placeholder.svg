@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#101826"/><stop offset="1" stop-color="#22304a"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#g)"/>
+<g stroke-width="7" stroke-linecap="round" opacity="0.9">
+<path d="M60 300h150l40-60h150" stroke="#e2432f"/><path d="M60 330h120l50 40h180" stroke="#2fa75a"/>
+<path d="M60 270h180l30-40h190" stroke="#f0b429"/><path d="M60 360h200l40-30h150" stroke="#2f6fd0"/>
+</g>
+<text x="60" y="150" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="76" font-weight="800">WD</text>
+<text x="60" y="200" fill="#93a1b8" font-family="Helvetica,Arial,sans-serif" font-size="26" letter-spacing="4">WIRING DIAGRAM PRO</text>
+</svg>
