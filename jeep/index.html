@@ -175,5 +175,11 @@
 .makeList a:hover{color:var(--blue)}
 </style></head><body>
 <header class="site"><div class="wrap"><a class="brand" href="/"><img src="/img/logo.png" alt=""><span>Wiring Diagram Pro<i>Color diagrams, real pages</i></span></a></div></header><div class="wires"></div>
-<div class="wrap"><div class="hero"><div class="eyebrow">Jeep</div><h1>Jeep wiring diagrams</h1></div>
-<section class="block"><ul class="makeList"><li><a href="/jeep/grand-cherokee/2014/">2014 Jeep Grand Cherokee</a> — 102 pages</li></ul></section></div></body></html>
+<div class="wrap"><div class="hero"><div class="eyebrow">Jeep</div><h1>Jeep wiring diagrams</h1><div class="srch" style="margin:18px 0 6px"><label for="q" style="display:block;font-weight:600;margin-bottom:6px">Find your car</label>
+<input id="q" type="search" autocomplete="off" inputmode="search" placeholder="Type a year, make, model or engine, e.g. 2011 F-150 or 5.4L" style="width:100%;max-width:640px;box-sizing:border-box;font-size:16px;padding:12px 14px;border:1px solid #c9d0dc;border-radius:10px">
+<p id="qn" aria-live="polite" style="margin:6px 0 0;font-size:14px;color:#5b6577"></p></div></div>
+<section class="block"><ul class="makeList"><li data-s="2014 jeep grand cherokee 3.6l v6"><a href="/jeep/grand-cherokee/2014/">2014 Jeep Grand Cherokee</a> — 102 pages</li></ul></section></div><script>(function(){var q=document.getElementById('q');if(!q)return;var items=[].slice.call(document.querySelectorAll('[data-s]')),n=document.getElementById('qn');
+function f(){var t=q.value.toLowerCase().replace(/[-\s]+/g,' ').trim().split(' ').filter(Boolean),c=0;
+items.forEach(function(e){var h=e.getAttribute('data-s').replace(/-/g,' ');var ok=t.every(function(w){return h.indexOf(w)>-1});e.style.display=ok?'':'none';if(ok)c++;});
+n.textContent=t.length?(c?c+' of '+items.length+' sets match':'No match. Try just the year or the model.'):'';}
+q.addEventListener('input',f);var m=/[?&]q=([^&]*)/.exec(location.search);if(m){q.value=decodeURIComponent(m[1].replace(/\+/g,' '));f();}})();</script></body></html>
