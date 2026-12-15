@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /kits/
 Sitemap: https://wiringdiagrampro.github.io/sitemap.xml
