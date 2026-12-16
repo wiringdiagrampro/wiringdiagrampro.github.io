@@ -1,0 +1,485 @@
+{
+ "2018-toyota-camry": {
+  "label": "2018 Toyota Camry",
+  "book": "2018_Toyota_Camry-with-cover.pdf",
+  "faults": {
+   "engine-performance": {
+    "system": "Engine Performance",
+    "page": 2,
+    "file": "2018-toyota-camry/engine-performance.png"
+   },
+   "transmission": {
+    "system": "Transmission",
+    "page": 44,
+    "file": "2018-toyota-camry/transmission.png"
+   },
+   "air-conditioning": {
+    "system": "Air Conditioning",
+    "page": 54,
+    "file": "2018-toyota-camry/air-conditioning.png"
+   },
+   "anti-lock-brakes": {
+    "system": "Anti-Lock Brakes",
+    "page": 65,
+    "file": "2018-toyota-camry/anti-lock-brakes.png"
+   },
+   "anti-theft": {
+    "system": "Anti-Theft",
+    "page": 74,
+    "file": "2018-toyota-camry/anti-theft.png"
+   },
+   "computer-data-lines": {
+    "system": "Computer Data Lines",
+    "page": 90,
+    "file": "2018-toyota-camry/computer-data-lines.png"
+   },
+   "cooling-fan": {
+    "system": "Cooling Fan",
+    "page": 97,
+    "file": "2018-toyota-camry/cooling-fan.png"
+   },
+   "cruise-control": {
+    "system": "Cruise Control",
+    "page": 100,
+    "file": "2018-toyota-camry/cruise-control.png"
+   },
+   "defoggers": {
+    "system": "Defoggers",
+    "page": 109,
+    "file": "2018-toyota-camry/defoggers.png"
+   },
+   "electronic-power-steering": {
+    "system": "Electronic Power Steering",
+    "page": 110,
+    "file": "2018-toyota-camry/electronic-power-steering.png"
+   },
+   "exterior-lights": {
+    "system": "Exterior Lights",
+    "page": 112,
+    "file": "2018-toyota-camry/exterior-lights.png"
+   },
+   "ground-distribution": {
+    "system": "Ground Distribution",
+    "page": 120,
+    "file": "2018-toyota-camry/ground-distribution.png"
+   },
+   "headlights": {
+    "system": "Headlights",
+    "page": 132,
+    "file": "2018-toyota-camry/headlights.png"
+   },
+   "horn": {
+    "system": "Horn",
+    "page": 137,
+    "file": "2018-toyota-camry/horn.png"
+   },
+   "instrument-cluster": {
+    "system": "Instrument Cluster",
+    "page": 138,
+    "file": "2018-toyota-camry/instrument-cluster.png"
+   },
+   "interior-lights": {
+    "system": "Interior Lights",
+    "page": 141,
+    "file": "2018-toyota-camry/interior-lights.png"
+   },
+   "navigation": {
+    "system": "Navigation",
+    "page": 155,
+    "file": "2018-toyota-camry/navigation.png"
+   },
+   "power-distribution": {
+    "system": "Power Distribution",
+    "page": 171,
+    "file": "2018-toyota-camry/power-distribution.png"
+   },
+   "power-door-locks": {
+    "system": "Power Door Locks",
+    "page": 181,
+    "file": "2018-toyota-camry/power-door-locks.png"
+   },
+   "power-mirrors": {
+    "system": "Power Mirrors",
+    "page": 192,
+    "file": "2018-toyota-camry/power-mirrors.png"
+   },
+   "power-seats": {
+    "system": "Power Seats",
+    "page": 194,
+    "file": "2018-toyota-camry/power-seats.png"
+   },
+   "power-topisunroof": {
+    "system": "Power Topisunroof",
+    "page": 198,
+    "file": "2018-toyota-camry/power-topisunroof.png"
+   },
+   "power-windows": {
+    "system": "Power Windows",
+    "page": 200,
+    "file": "2018-toyota-camry/power-windows.png"
+   },
+   "radio": {
+    "system": "Radio",
+    "page": 202,
+    "file": "2018-toyota-camry/radio.png"
+   },
+   "shift-interlock": {
+    "system": "Shift Interlock",
+    "page": 213,
+    "file": "2018-toyota-camry/shift-interlock.png"
+   },
+   "starting-charging": {
+    "system": "Starting-Charging",
+    "page": 219,
+    "file": "2018-toyota-camry/starting-charging.png"
+   },
+   "supplemental-restraints": {
+    "system": "Supplemental Restraints",
+    "page": 222,
+    "file": "2018-toyota-camry/supplemental-restraints.png"
+   },
+   "trunk-tailgate-fuel-door": {
+    "system": "Trunk, Tailgate, Fuel Door",
+    "page": 226,
+    "file": "2018-toyota-camry/trunk-tailgate-fuel-door.png"
+   },
+   "warning-systems": {
+    "system": "Warning Systems",
+    "page": 228,
+    "file": "2018-toyota-camry/warning-systems.png"
+   },
+   "wiper-washer": {
+    "system": "Wiper-Washer",
+    "page": 232,
+    "file": "2018-toyota-camry/wiper-washer.png"
+   }
+  }
+ },
+ "2015-chevrolet-silverado-1500": {
+  "label": "2015 Chevrolet Silverado 1500",
+  "book": "2015_Chevrolet_Silverado_1500-with-cover.pdf",
+  "faults": {
+   "engine-performance-4-3l": {
+    "system": "Engine Performance 4.3L",
+    "page": 2,
+    "file": "2015-chevrolet-silverado-1500/engine-performance-4-3l.png"
+   },
+   "transmission": {
+    "system": "Transmission",
+    "page": 20,
+    "file": "2015-chevrolet-silverado-1500/transmission.png"
+   },
+   "air-conditioning": {
+    "system": "Air Conditioning",
+    "page": 27,
+    "file": "2015-chevrolet-silverado-1500/air-conditioning.png"
+   },
+   "anti-lock-brakes": {
+    "system": "Anti-Lock Brakes",
+    "page": 35,
+    "file": "2015-chevrolet-silverado-1500/anti-lock-brakes.png"
+   },
+   "anti-theft": {
+    "system": "Anti-Theft",
+    "page": 38,
+    "file": "2015-chevrolet-silverado-1500/anti-theft.png"
+   },
+   "computer-data-lines": {
+    "system": "Computer Data Lines",
+    "page": 44,
+    "file": "2015-chevrolet-silverado-1500/computer-data-lines.png"
+   },
+   "cooling-fan": {
+    "system": "Cooling Fan",
+    "page": 49,
+    "file": "2015-chevrolet-silverado-1500/cooling-fan.png"
+   },
+   "cruise-control": {
+    "system": "Cruise Control",
+    "page": 50,
+    "file": "2015-chevrolet-silverado-1500/cruise-control.png"
+   },
+   "defoggers": {
+    "system": "Defoggers",
+    "page": 53,
+    "file": "2015-chevrolet-silverado-1500/defoggers.png"
+   },
+   "electronic-muffler": {
+    "system": "Electronic Muffler",
+    "page": 54,
+    "file": "2015-chevrolet-silverado-1500/electronic-muffler.png"
+   },
+   "electronic-power-steering": {
+    "system": "Electronic Power Steering",
+    "page": 55,
+    "file": "2015-chevrolet-silverado-1500/electronic-power-steering.png"
+   },
+   "electronic-suspension": {
+    "system": "Electronic Suspension",
+    "page": 56,
+    "file": "2015-chevrolet-silverado-1500/electronic-suspension.png"
+   },
+   "exterior-lights": {
+    "system": "Exterior Lights",
+    "page": 57,
+    "file": "2015-chevrolet-silverado-1500/exterior-lights.png"
+   },
+   "ground-distribution": {
+    "system": "Ground Distribution",
+    "page": 68,
+    "file": "2015-chevrolet-silverado-1500/ground-distribution.png"
+   },
+   "headlights": {
+    "system": "Headlights",
+    "page": 74,
+    "file": "2015-chevrolet-silverado-1500/headlights.png"
+   },
+   "horn": {
+    "system": "Horn",
+    "page": 76,
+    "file": "2015-chevrolet-silverado-1500/horn.png"
+   },
+   "instrument-cluster": {
+    "system": "Instrument Cluster",
+    "page": 77,
+    "file": "2015-chevrolet-silverado-1500/instrument-cluster.png"
+   },
+   "interior-lights": {
+    "system": "Interior Lights",
+    "page": 79,
+    "file": "2015-chevrolet-silverado-1500/interior-lights.png"
+   },
+   "memory-systems": {
+    "system": "Memory Systems",
+    "page": 85,
+    "file": "2015-chevrolet-silverado-1500/memory-systems.png"
+   },
+   "navigation": {
+    "system": "Navigation",
+    "page": 90,
+    "file": "2015-chevrolet-silverado-1500/navigation.png"
+   },
+   "power-distribution": {
+    "system": "Power Distribution",
+    "page": 101,
+    "file": "2015-chevrolet-silverado-1500/power-distribution.png"
+   },
+   "power-door-locks": {
+    "system": "Power Door Locks",
+    "page": 108,
+    "file": "2015-chevrolet-silverado-1500/power-door-locks.png"
+   },
+   "power-mirrors": {
+    "system": "Power Mirrors",
+    "page": 111,
+    "file": "2015-chevrolet-silverado-1500/power-mirrors.png"
+   },
+   "power-seats": {
+    "system": "Power Seats",
+    "page": 114,
+    "file": "2015-chevrolet-silverado-1500/power-seats.png"
+   },
+   "power-topisunroof": {
+    "system": "Power Topisunroof",
+    "page": 121,
+    "file": "2015-chevrolet-silverado-1500/power-topisunroof.png"
+   },
+   "power-windows": {
+    "system": "Power Windows",
+    "page": 122,
+    "file": "2015-chevrolet-silverado-1500/power-windows.png"
+   },
+   "radio": {
+    "system": "Radio",
+    "page": 124,
+    "file": "2015-chevrolet-silverado-1500/radio.png"
+   },
+   "shift-interlock": {
+    "system": "Shift Interlock",
+    "page": 137,
+    "file": "2015-chevrolet-silverado-1500/shift-interlock.png"
+   },
+   "starting-charging": {
+    "system": "Starting-Charging",
+    "page": 139,
+    "file": "2015-chevrolet-silverado-1500/starting-charging.png"
+   },
+   "supplemental-restraints": {
+    "system": "Supplemental Restraints",
+    "page": 141,
+    "file": "2015-chevrolet-silverado-1500/supplemental-restraints.png"
+   },
+   "warning-systems": {
+    "system": "Warning Systems",
+    "page": 144,
+    "file": "2015-chevrolet-silverado-1500/warning-systems.png"
+   },
+   "wiper-washer": {
+    "system": "Wiper-Washer",
+    "page": 146,
+    "file": "2015-chevrolet-silverado-1500/wiper-washer.png"
+   }
+  }
+ },
+ "2020-toyota-4runner": {
+  "label": "2020 Toyota 4Runner",
+  "book": "2020_Toyota_4Runner-with-cover.pdf",
+  "faults": {
+   "engine-performance-4-0l": {
+    "system": "Engine Performance 4.0L",
+    "page": 2,
+    "file": "2020-toyota-4runner/engine-performance-4-0l.png"
+   },
+   "transmission": {
+    "system": "Transmission",
+    "page": 9,
+    "file": "2020-toyota-4runner/transmission.png"
+   },
+   "air-conditioning": {
+    "system": "Air Conditioning",
+    "page": 15,
+    "file": "2020-toyota-4runner/air-conditioning.png"
+   },
+   "anti-lock-brakes": {
+    "system": "Anti-Lock Brakes",
+    "page": 19,
+    "file": "2020-toyota-4runner/anti-lock-brakes.png"
+   },
+   "anti-theft": {
+    "system": "Anti-Theft",
+    "page": 24,
+    "file": "2020-toyota-4runner/anti-theft.png"
+   },
+   "computer-data-lines": {
+    "system": "Computer Data Lines",
+    "page": 38,
+    "file": "2020-toyota-4runner/computer-data-lines.png"
+   },
+   "cruise-control": {
+    "system": "Cruise Control",
+    "page": 40,
+    "file": "2020-toyota-4runner/cruise-control.png"
+   },
+   "defoggers": {
+    "system": "Defoggers",
+    "page": 42,
+    "file": "2020-toyota-4runner/defoggers.png"
+   },
+   "electronic-power-steering": {
+    "system": "Electronic Power Steering",
+    "page": 44,
+    "file": "2020-toyota-4runner/electronic-power-steering.png"
+   },
+   "electronic-suspension": {
+    "system": "Electronic Suspension",
+    "page": 45,
+    "file": "2020-toyota-4runner/electronic-suspension.png"
+   },
+   "exterior-lights": {
+    "system": "Exterior Lights",
+    "page": 46,
+    "file": "2020-toyota-4runner/exterior-lights.png"
+   },
+   "ground-distribution": {
+    "system": "Ground Distribution",
+    "page": 52,
+    "file": "2020-toyota-4runner/ground-distribution.png"
+   },
+   "headlights": {
+    "system": "Headlights",
+    "page": 57,
+    "file": "2020-toyota-4runner/headlights.png"
+   },
+   "horn": {
+    "system": "Horn",
+    "page": 60,
+    "file": "2020-toyota-4runner/horn.png"
+   },
+   "instrument-cluster": {
+    "system": "Instrument Cluster",
+    "page": 61,
+    "file": "2020-toyota-4runner/instrument-cluster.png"
+   },
+   "interior-lights": {
+    "system": "Interior Lights",
+    "page": 64,
+    "file": "2020-toyota-4runner/interior-lights.png"
+   },
+   "memory-systems": {
+    "system": "Memory Systems",
+    "page": 68,
+    "file": "2020-toyota-4runner/memory-systems.png"
+   },
+   "navigation": {
+    "system": "Navigation",
+    "page": 69,
+    "file": "2020-toyota-4runner/navigation.png"
+   },
+   "power-distribution": {
+    "system": "Power Distribution",
+    "page": 81,
+    "file": "2020-toyota-4runner/power-distribution.png"
+   },
+   "power-door-locks": {
+    "system": "Power Door Locks",
+    "page": 90,
+    "file": "2020-toyota-4runner/power-door-locks.png"
+   },
+   "power-mirrors": {
+    "system": "Power Mirrors",
+    "page": 100,
+    "file": "2020-toyota-4runner/power-mirrors.png"
+   },
+   "power-seats": {
+    "system": "Power Seats",
+    "page": 102,
+    "file": "2020-toyota-4runner/power-seats.png"
+   },
+   "power-topisunroof": {
+    "system": "Power Topisunroof",
+    "page": 106,
+    "file": "2020-toyota-4runner/power-topisunroof.png"
+   },
+   "power-windows": {
+    "system": "Power Windows",
+    "page": 107,
+    "file": "2020-toyota-4runner/power-windows.png"
+   },
+   "radio": {
+    "system": "Radio",
+    "page": 109,
+    "file": "2020-toyota-4runner/radio.png"
+   },
+   "shift-interlock": {
+    "system": "Shift Interlock",
+    "page": 117,
+    "file": "2020-toyota-4runner/shift-interlock.png"
+   },
+   "starting-charging": {
+    "system": "Starting-Charging",
+    "page": 119,
+    "file": "2020-toyota-4runner/starting-charging.png"
+   },
+   "supplemental-restraints": {
+    "system": "Supplemental Restraints",
+    "page": 122,
+    "file": "2020-toyota-4runner/supplemental-restraints.png"
+   },
+   "trunk-tailgate-fuel-door": {
+    "system": "Trunk, Tailgate, Fuel Door",
+    "page": 125,
+    "file": "2020-toyota-4runner/trunk-tailgate-fuel-door.png"
+   },
+   "warning-systems": {
+    "system": "Warning Systems",
+    "page": 128,
+    "file": "2020-toyota-4runner/warning-systems.png"
+   },
+   "wiper-washer": {
+    "system": "Wiper-Washer",
+    "page": 130,
+    "file": "2020-toyota-4runner/wiper-washer.png"
+   }
+  }
+ }
+}
