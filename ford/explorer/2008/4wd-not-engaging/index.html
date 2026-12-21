@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2008 Ford Explorer 4WD Not Working? The Wiring Page That Shows Why</title>
-<meta name="description" content="When 4WD will not engage, the fault is usually in the circuit that commands the transfer case, not in the transfer case itself. This is the 4WD circuit pag">
+<title>2008 Ford Explorer 4WD Not Working? Test the Circuit Before the Transfer Case</title>
+<meta name="description" content="When the 4WD light will not come on and the transfer case does not engage, the fault is usually in the circuit that commands it, not in the case itself. Th">
 <link rel="canonical" href="https://wiringdiagrampro.github.io/ford/explorer/2008/4wd-not-engaging/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="2008 Ford Explorer 4WD Not Working? The Wiring Page That Shows Why">
-<meta property="og:description" content="When 4WD will not engage, the fault is usually in the circuit that commands the transfer case, not in the transfer case itself. This is the 4WD circuit pag">
+<meta property="og:title" content="2008 Ford Explorer 4WD Not Working? Test the Circuit Before the Transfer Case">
+<meta property="og:description" content="When the 4WD light will not come on and the transfer case does not engage, the fault is usually in the circuit that commands it, not in the case itself. Th">
 <meta property="og:image" content="https://wiringdiagrampro.github.io/img/problems/explorer-4wd.png">
 <link rel="icon" href="/img/logo.png">
 <script type="application/ld+json">{
@@ -210,8 +210,7 @@
   header.site form input{width:100%!important}
   .hdr-cta{margin-left:auto}
 }
-</style></head><body>
-<div class="util"><div class="wrap">
+</style></head>l"><div class="wrap">
   <div><b>Instant PDF download</b> · no subscription · 81 sets on this site</div>
   <div>Buying for two cars? Code <b>2CARS</b> takes 20% off</div></div></div>
 <header class="site"><div class="wrap">
@@ -224,19 +223,19 @@
   <div class="hero">
     <div class="eyebrow">Ford Explorer 2008 · 4WD circuit</div>
     <h1>2008 Ford Explorer <em>4WD not engaging</em></h1>
-    <p class="lead">When 4WD will not engage, the fault is usually in the circuit that commands the transfer case, not in the transfer case itself. This is the 4WD circuit page from the same 89-page set the PDF delivers, at full size.</p>
+    <p class="lead">When the 4WD light will not come on and the transfer case does not engage, the fault is usually in the circuit that commands it, not in the case itself. This is Fig. 76, the 4WD circuit from the 2008 Explorer set, page 82 of the 89-page PDF, at full size.</p>
   </div>
   <section class="block">
     <div class="shot"><div class="frame"><img src="/img/problems/explorer-4wd.png" alt="Ford Explorer 2008 · 4WD circuit wiring diagram page" loading="lazy"></div>
-    <p class="cap">4WD circuit, 2008 Ford Explorer. 4x4 control module, mode select switch, transfer case shift motor and clutch.</p></div>
+    <p class="cap">Fig. 76, 4WD circuit, page 82 of the 2008 Ford Explorer set: four-wheel drive control module, mode select switch, transfer case shift motor and clutch.</p></div>
   </section>
   <section class="block">
     <div class="sec-head"><h2>What the page covers</h2></div>
-    <p>The page runs from the mode select switch and the 4x4 control module down to the transfer case shift motor and its clutch coil. Wire colours, connector numbers and the fuses and grounds that feed the module are printed on the lines, so you can meter the switch input and the motor connector instead of guessing.</p><p>It is a straight read: switch input at the module, module outputs to the motor, and the grounds that finish the circuit.</p>
+    <p>Start at the four-wheel drive control module, behind the right side of the dash. It has two connectors: C281A, the upper row of signals, and C281B, the outputs to the motor. Check that the module is alive before anything else. Fuse 18, 10A, feeds it only with the run/start relay energised, through C2280D pin 21. Fuse 23 and fuse 26, 20A each, sit hot at all times in the battery junction box at the left side of the engine compartment, through C2280C pin 23. A blown 18 kills the module with the key on and leaves the switch dead, which reads like a failed switch and is not.</p><p>Next the switch. The four-wheel drive switch sends its position on WHT/BLU at pin 3, WHT/BRN at pin 2 and GRY/ORG at pin 5, with BLU/GRN at pin 6 as the 4x4 LOW signal. At the module those land on C281A pin 11 for the mode select switch, pin 20 for its return and pin 18 for the 4WD mode LED, so you can watch the module see each position instead of guessing at the switch.</p><p>Then the outputs. C281B drives the shift motor: GRY/ORG at pin 4 turns it one way, BRN/GRN at pin 5 the other, and GRY/BRN at pin 1 is the clutch coil. The motor connector at the transfer case carries those two drive wires plus LT GRN/BRN, BRN/WHT, WHT/ORG, VIO/GRN, BRN/YEL and GRN/ORG for the position contacts. Grounds finish it: C281B pin 3 and pin 10, to G200 at the right kick panel, G302 at the base of the right B pillar and G101 at the left front corner of the engine compartment.</p><p>Meter the module outputs while a helper turns the switch. If the motor wires move and the case does not, the fault is in the motor or the case. If they do not move and the fuses and grounds are good, the module is not commanding.</p>
   </section>
   <section class="block">
     <div class="sec-head"><h2>What to check, in this order</h2></div>
-    <ul class="checks"><li>Mode select switch: power in, and the signal the module should see in each position</li><li>4x4 control module: battery feed, ignition feed and its grounds</li><li>Transfer case shift motor connector: motor drive and clutch circuits</li><li>The fuses in the battery junction box that feed the module</li></ul>
+    <ul class="checks"><li>Fuse 18 (10A) feeds the module on run/start; fuses 23 and 26 (20A) are hot at all times in the battery junction box</li><li>Mode select switch: WHT/BLU pin 3, WHT/BRN pin 2, GRY/ORG pin 5, BLU/GRN pin 6 (4x4 LOW), amber indicator and illumination</li><li>Module inputs at C281A: pin 11 switch, pin 20 switch return, pin 18 4WD mode LED, pin 19 neutral tow indicator</li><li>Module outputs at C281B: pin 4 motor CW, pin 5 motor CCW, pin 1 clutch coil, pins 3 and 10 grounds</li><li>Transfer case shift motor connector: pins 15, 14, 16, 10, 13, 9, 1 and 5 for the motor and position contacts</li><li>Grounds G200 (right kick panel), G302 (base of right B pillar), G101 (left front corner of engine compartment)</li></ul>
   </section>
 
   <section class="block" id="buy">
